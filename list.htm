@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>栏目列表 | 环境健康与矿山生态修复教师团队</title>
+  <meta name="description" content="环境健康与矿山生态修复教师团队栏目列表：新闻动态、通知公告、科研方向、论文、专利、专著、获奖与教师团队。">
+  <link rel="icon" href="assets/brand/team-icon-64.png">
+  <link rel="stylesheet" href="css/zhanqun.css">
+</head>
+<body data-page="list">
+
+  <!-- 品牌条 -->
+  <header class="zq-top">
+    <div class="zq-container zq-top__inner">
+      <div class="zq-top__brand">
+        <img class="zq-top__icon" src="assets/brand/team-icon-200.png" alt="团队标识">
+        <div class="zq-top__names">
+          <div class="zq-top__name"></div>
+          <div class="zq-top__badge"></div>
+        </div>
+      </div>
+      <ul class="zq-top__links"></ul>
+    </div>
+  </header>
+
+  <!-- 主导航 -->
+  <nav class="zq-nav">
+    <div class="zq-container zq-nav__inner"></div>
+  </nav>
+
+  <main class="zq-container zq-page">
+    <!-- 当前位置面包屑 -->
+    <nav class="zq-crumb"></nav>
+
+    <section class="zq-row">
+      <div class="zq-col-main">
+        <header class="zq-list-head">
+          <h1></h1>
+          <p class="zq-list-head__en"></p>
+        </header>
+        <div class="zq-list-panel">
+          <!-- LOOP: list.items -->
+          <ul class="zq-list" data-loop="list.items"></ul>
+          <nav class="zq-pager" aria-label="分页"></nav>
+        </div>
+      </div>
+
+      <aside class="zq-col-side">
+        <section class="zq-window">
+          <div class="zq-window__head">
+            <div class="zq-window__title">
+              <span class="zq-window__marker"></span>
+              <h2>通知公告</h2>
+              <span class="zq-window__en">NOTICE</span>
+            </div>
+            <a class="zq-window__more" href="list.htm?col=notices">更多+</a>
+          </div>
+          <div class="zq-window__body">
+            <!-- LOOP: side.notices -->
+            <ul class="zq-list zq-list--plain zq-side-notices"></ul>
+          </div>
+        </section>
+
+        <section class="zq-window">
+          <div class="zq-window__head">
+            <div class="zq-window__title">
+              <span class="zq-window__marker"></span>
+              <h2>栏目导航</h2>
+              <span class="zq-window__en">COLUMNS</span>
+            </div>
+          </div>
+          <div class="zq-window__body">
+            <!-- LOOP: side.columns -->
+            <div class="zq-side-columns" style="display:flex;flex-direction:column;gap:10px;"></div>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="zq-footer">
+    <div class="zq-container zq-footer__inner">
+      <span class="zq-footer__copy"></span>
+      <span class="zq-footer__address"></span>
+      <span class="zq-footer__email"></span>
+    </div>
+  </footer>
+
+  <!-- ============ 循环模板 ============ -->
+
+  <template id="tpl-list-item">
+    <li class="zq-list__item">
+      <span class="zq-list__dot"></span>
+      <div class="zq-list__main">
+        <a class="zq-list__title" href="javascript:void(0)" data-field="title"></a>
+        <div class="zq-list__summary" data-field="summary"></div>
+        <div class="zq-list__meta">
+          <span data-field="date"></span>
+          <span class="src" data-field="source"></span>
+          <span class="src" data-field="category"></span>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <template id="tpl-side-notice">
+    <li class="zq-list__item">
+      <span class="zq-list__dot"></span>
+      <div class="zq-list__main">
+        <a class="zq-list__title" href="javascript:void(0)" data-field="title"></a>
+        <div class="zq-list__meta"><span data-field="date"></span></div>
+      </div>
+    </li>
+  </template>
+
+  <template id="tpl-column-link">
+    <a href="javascript:void(0)"></a>
+  </template>
+
+  <template id="tpl-teacher-card">
+    <div class="zq-teacher-card">
+      <img class="zq-teacher-card__photo" data-field="photo" alt="">
+      <div class="zq-teacher-card__body">
+        <div>
+          <span class="zq-teacher-card__name" data-field="name"></span>
+          <span class="zq-teacher-card__title" data-field="title"></span>
+        </div>
+        <div class="zq-teacher-card__field" data-field="discipline"></div>
+        <div class="zq-teacher-card__field" data-field="area"></div>
+      </div>
+    </div>
+  </template>
+
+  <script src="data/content.js"></script>
+  <script src="js/zhanqun.js"></script>
+</body>
+</html>
